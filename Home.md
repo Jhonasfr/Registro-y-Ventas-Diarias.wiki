@@ -19,7 +19,7 @@ Desarrollar una aplicación web simple que permita a los usuarios registrar cada
 **Objetivos específicos:**  
 - Registrar las ventas diarias de manera rápida y sencilla.  
 - Mantener actualizado el inventario automáticamente con cada venta.  
-- Mostrar estadísticas de productos más vendidos y ganancias totales.  
+- Mostrar estadísticas de ganancias totales.  
 
 **Restricciones de negocio:**  
 - La solución debe ser fácil de usar para personas sin experiencia técnica. <br> - El sistema debe funcionar sin conexión a internet (uso local). <br> - Debe asegurar la integridad de los datos durante las operaciones. <br>
