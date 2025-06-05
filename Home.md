@@ -2,14 +2,19 @@
 
 ## 1. Planteamiento del problema
 
-Los negocios pequeños no registran sus ventas diarias de forma digital, lo que dificulta conocer con precisión las ganancias diarias, los productos más vendidos y el control de inventario en tiempo real. Esta situación provoca pérdidas de información, errores en la gestión y dificultades para la toma de decisiones.
+Un pequeño negocio local (por ejemplo, una tienda de abarrotes, un puesto de dulces, o un emprendedor individual) no cuenta con un sistema eficiente para registrar sus ventas diarias. Actualmente, las ventas se anotan manualmente en cuadernos o se recuerdan de forma mental, lo que lleva a:
+
+-Dificultad para obtener un resumen rápido del total vendido al final del día.
+-Errores al sumar las ventas.
+-Falta de un historial digital que permita analizar el rendimiento a lo largo del tiempo.
+-Pérdida de información si los registros manuales se extravían o dañan.
 
 ---
 
 ## 2. Objetivos y restricciones de negocio
 
 **Objetivo general:**  
-Desarrollar una aplicación web que permita a los negocios pequeños registrar y consultar sus ventas diarias, controlar inventario y generar estadísticas básicas para facilitar la gestión comercial.
+Desarrollar una aplicación web simple que permita a los usuarios registrar cada venta individualmente (producto/descripción, cantidad, precio unitario) y que, al final del día o en cualquier momento, muestre un resumen del total de ventas realizadas hasta ese momento.
 
 **Objetivos específicos:**  
 - Registrar las ventas diarias de manera rápida y sencilla.  
