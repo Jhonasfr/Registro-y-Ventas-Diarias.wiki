@@ -33,7 +33,7 @@ La solución será desarrollada exclusivamente usando **JavaScript** para la ló
 
 | ID   | Historia de Usuario                                        | Criterios de Aceptación                                           |
 |-------|------------------------------------------------------------|------------------------------------------------------------------|
-| HU1   | Como usuario, quiero registrar una venta con el nombre del producto, cantidad y precio para saber cuánto he vendido. | - El sistema debe permitir ingresar producto, cantidad y precio. <br> - La venta se debe guardar correctamente. |
+| HU1   | Como usuario, quiero registrar una venta con el nombre del producto, cantidad y precio para saber cuánto he vendido. | - El sistema debe permitir ingresar producto, cantidad y precio. <br> - La venta se debe guardar correctamente. Registro guardado en localStorage. Cálculo automático del total (cantidad * precio).|
 | HU2   | Como usuario quiero ver el inventario actualizado para saber qué productos quedan. | - El inventario debe restar automáticamente la cantidad vendida. |
 | HU3   | Como usuario quiero consultar los productos más vendidos para identificar tendencias. | - El sistema debe mostrar una lista ordenada de productos por cantidad vendida. |
 | HU4   | Como usuario quiero eliminar una venta errónea para mantener la información correcta. | - Se debe permitir eliminar ventas y actualizar inventario automáticamente. |
