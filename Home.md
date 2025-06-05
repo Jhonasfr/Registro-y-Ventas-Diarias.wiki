@@ -82,7 +82,7 @@ Se propone una arquitectura **MVC (Modelo-Vista-Controlador)** simple:
 ## 8. Tecnologías, herramientas y conceptos aplicados
 
 - JavaScript Vanilla (sin frameworks).  
-- HTML5 y CSS para interfaz.  
+- HTML y CSS para interfaz.  
 - Uso de `localStorage` para almacenamiento persistente local.  
 - Arquitectura MVC.  
 - Control de versiones con Git y flujo Git Flow.  
